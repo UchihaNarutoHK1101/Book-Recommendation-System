@@ -1,0 +1,14 @@
+{
+  "run_id": "demo",
+  "books": {
+    "b03": {"title": "Dune", "authors": ["Frank Herbert"]},
+    "b04": {"title": "Mistborn", "authors": ["Brandon Sanderson"]},
+    "b05": {"title": "The Hobbit", "authors": ["J. R. R. Tolkien"]}
+  },
+  "rankings": {
+    "popularity": {"status": "ok", "book_ids": ["b03", "b04"]},
+    "content": {"status": "ok", "book_ids": ["b04", "b05"]},
+    "als": {"status": "ok", "book_ids": ["b03", "b05"]},
+    "hybrid": {"status": "ok", "book_ids": ["b04", "b03"]}
+  }
+}
